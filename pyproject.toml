@@ -1,0 +1,30 @@
+[project]
+name = "ghostlink-secure-messaging"
+version = "0.1.0.dev0"
+description = "Offline peer-to-peer encrypted messaging over local networks."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "network: opens local sockets (loopback only)",
+    "ui: requires a Qt display or offscreen platform",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests use assert, fixed fake passphrases, and throwaway material on purpose.
+"tests/**" = ["S101", "S105", "S106"]
+"scripts/**" = ["S101"]
+
+[tool.bandit]
+exclude_dirs = [".venv", "tests"]

@@ -1,0 +1,46 @@
+# Private identity material. Never commit.
+*.key
+*.pem
+*.p12
+*.pfx
+identity/
+keys/
+
+# Local databases and user data.
+*.db
+*.sqlite
+*.sqlite3
+*.sqlcipher
+data/
+history/
+downloads/
+
+# Environment files and local config.
+.env
+.env.*
+config.local.*
+settings.local.json
+
+# Python and tooling.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Build artifacts.
+build/
+dist/
+*.spec.bak
+*.egg-info/
+
+# OS and editor noise.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

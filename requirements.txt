@@ -1,0 +1,10 @@
+# GhostLink runtime dependencies. Exact pins, reviewed per release.
+# Re-run pip-audit (see requirements-dev.txt) before every release.
+
+PySide6==6.12.1
+cryptography==51.0.1
+argon2-cffi==25.1.0
+qrcode==8.2
+
+# Windows-only: DPAPI wrapping of the local identity key.
+pywin32==312; sys_platform == "win32"

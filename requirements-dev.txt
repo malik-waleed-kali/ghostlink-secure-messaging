@@ -1,0 +1,9 @@
+# Development and CI tooling. Install runtime requirements first.
+-r requirements.txt
+
+pytest==9.2.0
+pytest-qt==4.5.0
+ruff==0.17.6
+bandit==1.9.4
+pip-audit==2.10.1
+pyinstaller==6.22.3
